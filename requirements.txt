@@ -1,0 +1,7 @@
+streamlit==1.68.0
+langchain==1.6.0
+langchain-openai==1.8.9
+langchain-chroma==1.2.0
+langchain-text-splitters==1.2.0
+pypdf==7.2.0
+python-dotenv==1.2.4

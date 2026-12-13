@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+chroma_db/
+*.sqlite3
+.DS_Store
+Thumbs.db
